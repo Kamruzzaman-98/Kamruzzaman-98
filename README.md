@@ -22,7 +22,7 @@ IsDB-BISEW IT Scholarship Programme | Sep 2024 – Jul 2025
 Dhaka College, University of Dhaka | 2020 – 2021 
 
 **Bachelor of Social Sciences (BSS) in Economics**  
-Dhaka College, University of Dhaka | 2014 – 2015
+Dhaka College, University of Dhaka | 2018
 
 ---
 
